@@ -1,5 +1,7 @@
 # Ethara — Inventory & Order Management System
 
+Live URL - https://inventory-app-frontend-hazel.vercel.app/
+
 A full-stack application for managing products, customers, orders, and inventory tracking.
 
 ## 🏗️ Tech Stack
@@ -181,6 +183,4 @@ REACT_APP_API_URL=http://localhost:8000 npm start
 
 ---
 
-## 📄 License
-
-MIT
+- Adarsh Pratap Singh Chauhan
